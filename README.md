@@ -143,13 +143,13 @@ https://your-project.vercel.app
 
 ### 3. Set the production URL
 
-After the first deployment, add this environment variable in **Project Settings → Environment Variables**:
+On Vercel, the metadata URL automatically falls back to the project's production domain. To use a custom domain instead, add this environment variable in **Project Settings → Environment Variables**:
 
 ```text
 NEXT_PUBLIC_SITE_URL=https://your-project.vercel.app
 ```
 
-Add it to the **Production** environment, then redeploy. This ensures social preview links use the live domain instead of `localhost`.
+Add it to the **Production** environment, then redeploy. This ensures social preview links use the custom domain instead of the default Vercel URL.
 
 ### 4. Publish updates
 
