@@ -26,7 +26,7 @@ export default function Home() {
       </a>
 
       <header className="sticky top-0 z-50 border-b border-paper/10 bg-forest/95 text-paper backdrop-blur-md">
-        <div className="mx-auto flex h-[76px] max-w-[1180px] items-center justify-between px-5 sm:px-8 lg:px-10">
+        <div className="mx-auto flex h-19 max-w-295 items-center justify-between px-5 sm:px-8 lg:px-10">
           <a
             href="#top"
             className="group flex items-center gap-3"
@@ -36,14 +36,19 @@ export default function Home() {
               {site.initials}
             </span>
             <span className="flex flex-col leading-none">
-              <span className="text-[13px] font-medium tracking-[-0.01em]">{site.shortName}</span>
+              <span className="text-[13px] font-medium tracking-[-0.01em]">
+                {site.shortName}
+              </span>
               <span className="mt-1 font-mono text-[8px] tracking-[0.12em] text-paper/60 uppercase">
                 {site.role}
               </span>
             </span>
           </a>
 
-          <nav aria-label="Main navigation" className="hidden items-center gap-7 md:flex">
+          <nav
+            aria-label="Main navigation"
+            className="hidden items-center gap-7 md:flex"
+          >
             {navigation.map((item) => (
               <a
                 key={item.href}
@@ -60,7 +65,7 @@ export default function Home() {
               href={site.github}
               target="_blank"
               rel="noreferrer"
-              className="group hidden items-center gap-2 rounded-full border border-paper/15 px-4 py-2.5 text-[12px] font-medium transition-colors hover:border-paper/35 hover:bg-paper/[0.06] sm:inline-flex"
+              className="group hidden items-center gap-2 rounded-full border border-paper/15 px-4 py-2.5 text-[12px] font-medium transition-colors hover:border-paper/35 hover:bg-paper/6 sm:inline-flex"
             >
               <GithubIcon className="size-3.5 text-paper/65" />
               GitHub
@@ -73,13 +78,19 @@ export default function Home() {
       </header>
 
       <main id="main" className="flex-1">
-        <section id="top" className="relative isolate overflow-hidden bg-forest text-paper">
-          <div aria-hidden="true" className="hero-grid absolute inset-0 opacity-80" />
+        <section
+          id="top"
+          className="relative isolate overflow-hidden bg-forest text-paper"
+        >
           <div
             aria-hidden="true"
-            className="absolute top-[-18rem] right-[-12rem] size-[36rem] rounded-full bg-accent/[0.07] blur-3xl"
+            className="hero-grid absolute inset-0 opacity-80"
           />
-          <div className="relative mx-auto max-w-[1180px] px-5 pt-16 pb-14 sm:px-8 sm:pt-20 sm:pb-16 lg:px-10 lg:pt-24 lg:pb-20">
+          <div
+            aria-hidden="true"
+            className="absolute -top-72 -right-48 size-144 rounded-full bg-accent/[0.07] blur-3xl"
+          />
+          <div className="relative mx-auto max-w-295 px-5 pt-16 pb-14 sm:px-8 sm:pt-20 sm:pb-16 lg:px-10 lg:pt-24 lg:pb-20">
             <div className="grid items-center gap-16 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10">
               <div className="animate-rise">
                 <div className="flex items-center gap-3">
@@ -89,7 +100,7 @@ export default function Home() {
                   </p>
                 </div>
 
-                <h1 className="mt-7 max-w-[720px] text-[clamp(3.15rem,7.2vw,6.3rem)] leading-[0.91] font-medium tracking-[-0.068em]">
+                <h1 className="mt-7 max-w-180 text-[clamp(3.15rem,7.2vw,6.3rem)] leading-[0.91] font-medium tracking-[-0.068em]">
                   I build web
                   <br />
                   products that
@@ -97,10 +108,10 @@ export default function Home() {
                   <span className="text-accent">feel simple.</span>
                 </h1>
 
-                <p className="mt-8 max-w-[500px] text-[15px] leading-7 text-paper/62 sm:text-base sm:leading-8">
+                <p className="mt-8 max-w-125 text-[15px] leading-7 text-paper/62 sm:text-base sm:leading-8">
                   From the interface to the database, I turn ideas into clear,
-                  dependable digital experiences. I work across React, Next.js, and
-                  Node to build products that are useful and easy to use.
+                  dependable digital experiences. I work across React, Next.js,
+                  and Node to build products that are useful and easy to use.
                 </p>
 
                 <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -121,13 +132,15 @@ export default function Home() {
                 </div>
 
                 <div className="mt-12 flex items-center gap-3 border-t border-paper/10 pt-5 text-[11px] text-paper/60">
-                  <span className="font-mono tracking-[0.12em] uppercase">Currently</span>
+                  <span className="font-mono tracking-[0.12em] uppercase">
+                    Currently
+                  </span>
                   <span className="h-px w-6 bg-paper/20" />
                   <span>Building across the interface, APIs, and data</span>
                 </div>
               </div>
 
-              <div className="animate-rise-late relative mx-auto aspect-square w-full max-w-[475px] lg:mr-0">
+              <div className="animate-rise-late relative mx-auto aspect-square w-full max-w-118.75 lg:mr-0">
                 <div aria-hidden="true" className="orbit-ring orbit-ring-one" />
                 <div aria-hidden="true" className="orbit-ring orbit-ring-two" />
                 <div
@@ -150,7 +163,9 @@ export default function Home() {
                   <span className="grid size-6 place-items-center rounded-full bg-paper/10">
                     <SparkIcon className="size-3 text-accent" />
                   </span>
-                  <span className="text-[10px] font-medium">React + Next.js</span>
+                  <span className="text-[10px] font-medium">
+                    React + Next.js
+                  </span>
                 </div>
 
                 <div className="animate-float absolute top-[25%] right-[-2%] rounded-full border border-accent/20 bg-accent px-4 py-2.5 text-[10px] font-medium text-ink shadow-[0_10px_35px_rgba(215,240,108,0.15)] [animation-delay:-2.2s] sm:right-[1%]">
@@ -171,7 +186,7 @@ export default function Home() {
         </section>
 
         <section id="work" className="scroll-mt-20 py-24 sm:py-28 lg:py-32">
-          <div className="mx-auto max-w-[1180px] px-5 sm:px-8 lg:px-10">
+          <div className="mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
               <div>
                 <Eyebrow>01 / Selected work</Eyebrow>
@@ -179,7 +194,7 @@ export default function Home() {
                   Built with purpose.
                 </h2>
               </div>
-              <p className="max-w-[350px] text-sm leading-6 text-moss">
+              <p className="max-w-87.5 text-sm leading-6 text-moss">
                 A look at what I&apos;ve built and how I think about digital
                 products.
               </p>
@@ -195,7 +210,7 @@ export default function Home() {
                     <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
                       Personal website / 2026
                     </p>
-                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-[0.1em] text-moss uppercase">
+                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
                       <span className="size-1.5 rounded-full bg-accent-strong" />
                       Live
                     </span>
@@ -203,13 +218,16 @@ export default function Home() {
                   <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
                     A portfolio built to grow.
                   </h3>
-                  <p className="mt-3 max-w-[520px] text-sm leading-6 text-moss">
-                    A responsive home for my work, designed around clear hierarchy,
-                    fast pages, and content that is easy to update as new projects
-                    ship.
+                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
+                    A responsive home for my work, designed around clear
+                    hierarchy, fast pages, and content that is easy to update as
+                    new projects ship.
                   </p>
                   <div className="mt-8 flex flex-wrap items-center justify-between gap-5 border-t border-ink/10 pt-6">
-                    <ul aria-label="Technologies used" className="flex flex-wrap gap-1.5">
+                    <ul
+                      aria-label="Technologies used"
+                      className="flex flex-wrap gap-1.5"
+                    >
                       {["Next.js", "TypeScript", "Tailwind CSS"].map((item) => (
                         <li
                           key={item}
@@ -235,8 +253,8 @@ export default function Home() {
 
             <div className="mt-5 flex flex-col justify-between gap-4 rounded-2xl border border-dashed border-ink/15 px-5 py-4 sm:flex-row sm:items-center">
               <p className="text-xs leading-5 text-moss">
-                More case studies are on the way. GitHub is the best place to follow
-                along in the meantime.
+                More case studies are on the way. GitHub is the best place to
+                follow along in the meantime.
               </p>
               <a
                 href={site.github}
@@ -251,7 +269,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="about" className="scroll-mt-20 border-y border-ink/10 bg-paper-deep/55 py-24 sm:py-28 lg:py-32">
+        <section
+          id="about"
+          className="scroll-mt-20 border-y border-ink/10 bg-paper-deep/55 py-24 sm:py-28 lg:py-32"
+        >
           <div className="mx-auto max-w-[1180px] px-5 sm:px-8 lg:px-10">
             <div className="grid gap-12 lg:grid-cols-[0.78fr_1.22fr] lg:gap-20">
               <div>
@@ -280,16 +301,18 @@ export default function Home() {
 
               <div className="space-y-6 text-[15px] leading-7 text-moss sm:text-base sm:leading-8">
                 <p className="text-[clamp(1.25rem,2.1vw,1.65rem)] leading-[1.45] tracking-[-0.025em] text-ink">
-                  I enjoy the whole path of a product: understanding the problem,
-                  shaping the interface, and making the pieces work together.
+                  I enjoy the whole path of a product: understanding the
+                  problem, shaping the interface, and making the pieces work
+                  together.
                 </p>
                 <p>
                   Most of my work lives in the JavaScript ecosystem. React and
-                  Next.js help me build interfaces that stay understandable as they
-                  grow. Node, Express, Prisma, and PostgreSQL give those interfaces
-                  a solid foundation, with JWT authentication and authorization
-                  handling access to protected data. React Native and Expo are
-                  there when the experience needs to leave the browser.
+                  Next.js help me build interfaces that stay understandable as
+                  they grow. Node, Express, Prisma, and PostgreSQL give those
+                  interfaces a solid foundation, with JWT authentication and
+                  authorization handling access to protected data. React Native
+                  and Expo are there when the experience needs to leave the
+                  browser.
                 </p>
               </div>
             </div>
@@ -303,7 +326,8 @@ export default function Home() {
                   </h3>
                 </div>
                 <p className="max-w-[330px] text-xs leading-5 text-moss">
-                  A practical stack for building across the web, APIs, and mobile.
+                  A practical stack for building across the web, APIs, and
+                  mobile.
                 </p>
               </div>
 
@@ -339,7 +363,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="contact" className="relative scroll-mt-20 overflow-hidden py-24 sm:py-28 lg:py-32">
+        <section
+          id="contact"
+          className="relative scroll-mt-20 overflow-hidden py-24 sm:py-28 lg:py-32"
+        >
           <div
             aria-hidden="true"
             className="absolute -top-28 right-[-8rem] size-80 rounded-full border border-ink/10"
@@ -357,8 +384,9 @@ export default function Home() {
                   Let&apos;s make something useful.
                 </h2>
                 <p className="mt-7 max-w-[520px] text-sm leading-7 text-moss sm:text-base sm:leading-8">
-                  I&apos;m open to conversations about web products and full-stack
-                  work. If you have something in mind, I&apos;d be glad to hear it.
+                  I&apos;m open to conversations about web products and
+                  full-stack work. If you have something in mind, I&apos;d be
+                  glad to hear it.
                 </p>
               </div>
 
