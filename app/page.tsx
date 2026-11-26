@@ -18,6 +18,7 @@ function Eyebrow({ children }: { children: ReactNode }) {
     </p>
   );
 }
+
 export default function Home() {
   return (
     <>
@@ -200,7 +201,79 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="mt-12">
+            <div className="mt-12 space-y-6">
+              {/* Movie Review Project */}
+              <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
+                <div className="order-2 flex items-center justify-center overflow-hidden bg-forest/5 p-4 sm:p-6 lg:order-1">
+                  <img
+                    src="/movie-review.png"
+                    alt="Movie Review Web Application preview"
+                    className="w-full rounded-2xl border border-ink/10 object-cover shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+
+                <div className="order-1 flex flex-col p-6 sm:p-8 lg:order-2 lg:justify-center lg:p-10">
+                  <div className="flex items-center justify-between gap-4">
+                    <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
+                      Web application / 2026
+                    </p>
+                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
+                      <span className="size-1.5 rounded-full bg-accent-strong" />
+                      Live
+                    </span>
+                  </div>
+
+                  <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
+                    Movie Review App
+                  </h3>
+
+                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
+                    A movie discovery and review web application powered by the
+                    TMDB API, featuring dynamic genre filtering, real-time
+                    search, detailed movie pages, and actor profiles.
+                  </p>
+
+                  <ul
+                    aria-label="Technologies used"
+                    className="mt-6 flex flex-wrap gap-1.5"
+                  >
+                    {["Next.js", "TypeScript", "Tailwind CSS", "TMDB API"].map(
+                      (item) => (
+                        <li
+                          key={item}
+                          className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
+                        >
+                          {item}
+                        </li>
+                      ),
+                    )}
+                  </ul>
+
+                  <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-ink/10 pt-6">
+                    <a
+                      href="https://movie-review-sepia-three.vercel.app/"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group/btn inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-xs font-medium text-paper transition-colors hover:bg-forest"
+                    >
+                      Live Demo
+                      <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
+                    </a>
+
+                    <a
+                      href="https://github.com/kyawzin0-7-1/Movie-Review"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group/btn inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-5 py-2.5 text-xs font-medium text-ink transition-colors hover:border-ink/35 hover:bg-accent"
+                    >
+                      <GithubIcon className="size-3.5" />
+                      Code
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              {/* Existing Portfolio Project */}
               <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
                 <div className="order-2 lg:order-1">
                   <PortfolioVisual />
@@ -273,15 +346,15 @@ export default function Home() {
           id="about"
           className="scroll-mt-20 border-y border-ink/10 bg-paper-deep/55 py-24 sm:py-28 lg:py-32"
         >
-          <div className="mx-auto max-w-[1180px] px-5 sm:px-8 lg:px-10">
+          <div className="mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
             <div className="grid gap-12 lg:grid-cols-[0.78fr_1.22fr] lg:gap-20">
               <div>
                 <Eyebrow>02 / About</Eyebrow>
-                <h2 className="mt-4 max-w-[390px] text-[clamp(2.3rem,4.6vw,3.8rem)] leading-[0.98] font-medium tracking-[-0.055em]">
+                <h2 className="mt-4 max-w-97.5 text-[clamp(2.3rem,4.6vw,3.8rem)] leading-[0.98] font-medium tracking-[-0.055em]">
                   Good software should feel easy.
                 </h2>
 
-                <div className="mt-10 flex max-w-[330px] items-center gap-4 rounded-2xl border border-ink/12 bg-paper/65 p-4">
+                <div className="mt-10 flex max-w-82.5 items-center gap-4 rounded-2xl border border-ink/12 bg-paper/65 p-4">
                   <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-ink text-lg font-medium tracking-[-0.04em] text-paper">
                     {site.initials}
                   </span>
@@ -300,7 +373,7 @@ export default function Home() {
               </div>
 
               <div className="space-y-6 text-[15px] leading-7 text-moss sm:text-base sm:leading-8">
-                <p className="text-[clamp(1.25rem,2.1vw,1.65rem)] leading-[1.45] tracking-[-0.025em] text-ink">
+                <p className="text-[clamp(1.25rem,2.1vw,1.65rem)] leading-[1.45] tracking-tight text-ink">
                   I enjoy the whole path of a product: understanding the
                   problem, shaping the interface, and making the pieces work
                   together.
@@ -325,7 +398,7 @@ export default function Home() {
                     Tools I use to ship.
                   </h3>
                 </div>
-                <p className="max-w-[330px] text-xs leading-5 text-moss">
+                <p className="max-w-82.5 text-xs leading-5 text-moss">
                   A practical stack for building across the web, APIs, and
                   mobile.
                 </p>
@@ -369,21 +442,21 @@ export default function Home() {
         >
           <div
             aria-hidden="true"
-            className="absolute -top-28 right-[-8rem] size-80 rounded-full border border-ink/10"
+            className="absolute -top-28 -right-32 size-80 rounded-full border border-ink/10"
           />
           <div
             aria-hidden="true"
-            className="absolute -top-20 right-[-4rem] size-56 rounded-full bg-accent/55"
+            className="absolute -top-20 -right-16 size-56 rounded-full bg-accent/55"
           />
 
-          <div className="relative mx-auto max-w-[1180px] px-5 sm:px-8 lg:px-10">
+          <div className="relative mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
             <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-20">
               <div>
                 <Eyebrow>03 / Contact</Eyebrow>
-                <h2 className="mt-4 max-w-[720px] text-[clamp(2.7rem,6vw,5.4rem)] leading-[0.93] font-medium tracking-[-0.062em]">
+                <h2 className="mt-4 max-w-180 text-[clamp(2.7rem,6vw,5.4rem)] leading-[0.93] font-medium tracking-[-0.062em]">
                   Let&apos;s make something useful.
                 </h2>
-                <p className="mt-7 max-w-[520px] text-sm leading-7 text-moss sm:text-base sm:leading-8">
+                <p className="mt-7 max-w-130 text-sm leading-7 text-moss sm:text-base sm:leading-8">
                   I&apos;m open to conversations about web products and
                   full-stack work. If you have something in mind, I&apos;d be
                   glad to hear it.
@@ -437,7 +510,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-ink/10">
-        <div className="mx-auto flex max-w-[1180px] flex-col gap-5 px-5 py-7 text-[11px] text-moss sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
+        <div className="mx-auto flex max-w-295 flex-col gap-5 px-5 py-7 text-[11px] text-moss sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
           <div className="flex items-center gap-3">
             <span className="grid size-7 place-items-center rounded-full bg-ink font-mono text-[8px] font-medium text-paper">
               {site.initials}
