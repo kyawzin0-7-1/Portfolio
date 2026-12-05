@@ -202,6 +202,85 @@ export default function Home() {
             </div>
 
             <div className="mt-12 space-y-6">
+              {/* Social Web App Project */}
+              <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
+                <div className="order-2 flex items-center justify-center overflow-hidden bg-forest/5 p-4 sm:p-6 lg:order-1">
+                  <img
+                    src="/social-web-app.png"
+                    alt="Social Web App preview"
+                    className="w-full rounded-2xl border border-ink/10 object-cover shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div className="order-1 flex flex-col p-6 sm:p-8 lg:order-2 lg:justify-center lg:p-10">
+                  <div className="flex items-center justify-between gap-4">
+                    <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
+                      Full-stack web application / 2026
+                    </p>
+                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
+                      <span className="size-1.5 rounded-full bg-accent-strong" />
+                      Live
+                    </span>
+                  </div>
+
+                  <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
+                    Social Web App
+                  </h3>
+
+                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
+                    A full-stack social media application where users can
+                    register, log in, create posts, like and comment on posts.
+                    Built with a REST API, JWT authentication, and authorization
+                    to protect user data and actions.
+                  </p>
+
+                  <ul
+                    aria-label="Technologies used"
+                    className="mt-6 flex flex-wrap gap-1.5"
+                  >
+                    {[
+                      "React",
+                      "Vite",
+                      "TypeScript",
+                      "Node.js",
+                      "Express",
+                      "Prisma",
+                      "PostgreSQL",
+                    ].map((item) => (
+                      <li
+                        key={item}
+                        className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-ink/10 pt-6">
+                    <a
+                      href="https://social-web-app-qdws.vercel.app/"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group/btn inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-xs font-medium text-paper transition-colors hover:bg-forest"
+                    >
+                      Live Demo
+                      <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
+                    </a>
+
+                    <a
+                      href="https://github.com/kyawzin0-7-1/Social-Web-App"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group/btn inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-5 py-2.5 text-xs font-medium text-ink transition-colors hover:border-ink/35 hover:bg-accent"
+                    >
+                      <GithubIcon className="size-3.5" />
+                      Code
+                    </a>
+                  </div>
+                </div>
+              </article>
+
               {/* Movie Review Project */}
               <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
                 <div className="order-2 flex items-center justify-center overflow-hidden bg-forest/5 p-4 sm:p-6 lg:order-1">

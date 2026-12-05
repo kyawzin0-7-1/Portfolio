@@ -16,7 +16,7 @@ export function MobileNav() {
     <details ref={detailsRef} className="group relative md:hidden">
       <summary
         aria-label="Open navigation menu"
-        className="grid size-10 cursor-pointer list-none place-items-center rounded-full border border-paper/15 transition-colors hover:bg-paper/[0.06] [&::-webkit-details-marker]:hidden"
+        className="grid size-10 cursor-pointer list-none place-items-center rounded-full border border-paper/15 transition-colors hover:bg-paper/6 [&::-webkit-details-marker]:hidden"
       >
         <span className="flex w-4 flex-col gap-1" aria-hidden="true">
           <span className="h-px w-full bg-paper/75" />
@@ -51,4 +51,3 @@ export function MobileNav() {
     </details>
   );
 }
-
