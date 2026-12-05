@@ -19,6 +19,58 @@ function Eyebrow({ children }: { children: ReactNode }) {
   );
 }
 
+const additionalLearning = [
+  {
+    label: "Frontend Development",
+    description: "Building responsive and interactive user interfaces.",
+    items: [
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "JavaScript",
+      "ES6",
+      "OOP",
+      "DOM",
+      "TypeScript",
+      "Vite",
+    ],
+  },
+  {
+    label: "React Ecosystem",
+    description: "Building component-based applications with React.",
+    items: ["React", "React Router", "React Query", "React Hook Form", "MUI"],
+  },
+  {
+    label: "Backend Development",
+    description: "Working with APIs, databases, and authentication.",
+    items: [
+      "Node.js",
+      "Express",
+      "Prisma ORM",
+      "SQLite",
+      "REST API",
+      "JWT Authentication",
+    ],
+  },
+  {
+    label: "Mobile Development",
+    description: "Creating cross-platform mobile applications.",
+    items: ["React Native", "Expo", "Expo Router"],
+  },
+  {
+    label: "Modern Web Development",
+    description: "Exploring modern full-stack web development.",
+    items: [
+      "Next.js",
+      "App Router",
+      "shadcn/ui",
+      "Tailwind CSS",
+      "Server Actions",
+      "Route Handlers",
+    ],
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -79,6 +131,7 @@ export default function Home() {
       </header>
 
       <main id="main" className="flex-1">
+        {/* Hero */}
         <section
           id="top"
           className="relative isolate overflow-hidden bg-forest text-paper"
@@ -186,6 +239,7 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Selected Work */}
         <section id="work" className="scroll-mt-20 py-24 sm:py-28 lg:py-32">
           <div className="mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
@@ -352,7 +406,7 @@ export default function Home() {
                 </div>
               </article>
 
-              {/* Existing Portfolio Project */}
+              {/* Portfolio Project */}
               <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
                 <div className="order-2 lg:order-1">
                   <PortfolioVisual />
@@ -421,6 +475,7 @@ export default function Home() {
           </div>
         </section>
 
+        {/* About */}
         <section
           id="about"
           className="scroll-mt-20 border-y border-ink/10 bg-paper-deep/55 py-24 sm:py-28 lg:py-32"
@@ -515,6 +570,204 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Certifications */}
+        <section
+          id="certifications"
+          className="scroll-mt-20 py-24 sm:py-28 lg:py-32"
+        >
+          <div className="mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
+            <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+              <div>
+                <Eyebrow>03 / Certifications</Eyebrow>
+                <h2 className="mt-4 text-[clamp(2.3rem,5vw,4rem)] leading-[0.98] font-medium tracking-[-0.055em]">
+                  Learning with purpose.
+                </h2>
+              </div>
+              <p className="max-w-87.5 text-sm leading-6 text-moss">
+                Courses and certifications that helped build my foundation in
+                web development.
+              </p>
+            </div>
+
+            <div className="mt-12 grid gap-6 lg:grid-cols-2">
+              {/* Basic Course Certificate */}
+              <article className="group overflow-hidden rounded-[26px] border border-ink/12 bg-white/45">
+                <a
+                  href="https://fairwayweb.com/profile/certificate/2833"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="block overflow-hidden bg-paper-deep/50 p-4 sm:p-6"
+                  aria-label="View Basic Course Certificate"
+                >
+                  <img
+                    src="/basic_course_certificate.png"
+                    alt="Basic Course Certificate"
+                    className="w-full rounded-xl border border-ink/10 object-contain shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
+                    loading="lazy"
+                  />
+                </a>
+
+                <div className="p-6 sm:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
+                    Fairway Web / Basic Course
+                  </p>
+                  <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em]">
+                    Basic Course
+                  </h3>
+                  <p className="mt-3 text-sm leading-6 text-moss">
+                    A foundation in programming, web development, databases, and
+                    building web applications.
+                  </p>
+
+                  <ul className="mt-5 flex flex-wrap gap-1.5">
+                    {[
+                      "Python",
+                      "HTML",
+                      "CSS",
+                      "JavaScript",
+                      "Bootstrap",
+                      "SQL",
+                      "Flask",
+                      "CLI",
+                    ].map((item) => (
+                      <li
+                        key={item}
+                        className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href="https://fairwayweb.com/profile/certificate/2833"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group/link mt-7 inline-flex items-center gap-2 border-t border-ink/10 pt-5 text-xs font-medium transition-colors hover:text-moss"
+                  >
+                    View Certificate
+                    <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" />
+                  </a>
+                </div>
+              </article>
+
+              {/* Professional Course Certificate */}
+              <article className="group overflow-hidden rounded-[26px] border border-ink/12 bg-white/45">
+                <a
+                  href="https://fairwayweb.com/profile/certificate/2831"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="block overflow-hidden bg-paper-deep/50 p-4 sm:p-6"
+                  aria-label="View Professional Course Certificate"
+                >
+                  <img
+                    src="/professional_course_certificate.png"
+                    alt="Professional Course Certificate"
+                    className="w-full rounded-xl border border-ink/10 object-contain shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
+                    loading="lazy"
+                  />
+                </a>
+
+                <div className="p-6 sm:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
+                    Fairway Web / Professional Course
+                  </p>
+                  <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em]">
+                    Professional Course
+                  </h3>
+                  <p className="mt-3 text-sm leading-6 text-moss">
+                    Advanced web development topics covering frontend
+                    technologies, React, backend programming, databases, and
+                    Laravel.
+                  </p>
+
+                  <ul className="mt-5 flex flex-wrap gap-1.5">
+                    {[
+                      "HTML & CSS",
+                      "Bootstrap",
+                      "JavaScript",
+                      "ES6",
+                      "OOP",
+                      "Node.js",
+                      "TypeScript",
+                      "React",
+                      "React Query",
+                      "MUI",
+                      "PHP",
+                      "MySQL",
+                      "Laravel",
+                    ].map((item) => (
+                      <li
+                        key={item}
+                        className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href="https://fairwayweb.com/profile/certificate/2831"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group/link mt-7 inline-flex items-center gap-2 border-t border-ink/10 pt-5 text-xs font-medium transition-colors hover:text-moss"
+                  >
+                    View Certificate
+                    <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" />
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            {/* Additional Learning */}
+            <div className="mt-24 border-t border-ink/15 pt-10 sm:mt-28">
+              <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+                <div>
+                  <Eyebrow>Beyond certifications</Eyebrow>
+                  <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em] sm:text-3xl">
+                    Additional learning.
+                  </h3>
+                </div>
+                <p className="max-w-87.5 text-xs leading-5 text-moss">
+                  Other technologies and frameworks I have studied and practiced
+                  through hands-on learning and projects.
+                </p>
+              </div>
+
+              <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {additionalLearning.map((group) => (
+                  <article
+                    key={group.label}
+                    className="rounded-2xl border border-ink/12 bg-white/45 p-5"
+                  >
+                    <div className="flex items-start justify-between gap-4">
+                      <div>
+                        <h4 className="text-sm font-medium">{group.label}</h4>
+                        <p className="mt-2 text-[11px] leading-5 text-moss">
+                          {group.description}
+                        </p>
+                      </div>
+                      <span className="mt-1 size-2 shrink-0 rounded-full bg-accent-strong" />
+                    </div>
+
+                    <ul className="mt-5 flex flex-wrap gap-1.5">
+                      {group.items.map((item) => (
+                        <li
+                          key={item}
+                          className="rounded-full border border-ink/10 bg-paper px-2.5 py-1 text-[10px] text-moss"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact */}
         <section
           id="contact"
           className="relative scroll-mt-20 overflow-hidden py-24 sm:py-28 lg:py-32"
@@ -531,7 +784,7 @@ export default function Home() {
           <div className="relative mx-auto max-w-295 px-5 sm:px-8 lg:px-10">
             <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-20">
               <div>
-                <Eyebrow>03 / Contact</Eyebrow>
+                <Eyebrow>04 / Contact</Eyebrow>
                 <h2 className="mt-4 max-w-180 text-[clamp(2.7rem,6vw,5.4rem)] leading-[0.93] font-medium tracking-[-0.062em]">
                   Let&apos;s make something useful.
                 </h2>
@@ -588,6 +841,7 @@ export default function Home() {
         </section>
       </main>
 
+      {/* Footer */}
       <footer className="border-t border-ink/10">
         <div className="mx-auto flex max-w-295 flex-col gap-5 px-5 py-7 text-[11px] text-moss sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
           <div className="flex items-center gap-3">

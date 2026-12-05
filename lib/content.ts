@@ -1,6 +1,10 @@
 export const navigation = [
   { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
+  {
+    label: "Certifications",
+    href: "#certifications",
+  },
   { label: "Contact", href: "#contact" },
 ] as const;
 
@@ -56,4 +60,3 @@ export const stackGroups = [
     ],
   },
 ] as const;
-
