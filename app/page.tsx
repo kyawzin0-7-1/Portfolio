@@ -48,6 +48,7 @@ const additionalLearning = [
       "Express",
       "Prisma ORM",
       "SQLite",
+      "PostgreSQL",
       "REST API",
       "JWT Authentication",
     ],
