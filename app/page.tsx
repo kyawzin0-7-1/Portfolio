@@ -130,12 +130,12 @@ const projects = [
 
 function ProjectCard({ project }: { project: (typeof projects)[number] }) {
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-ink/12 bg-white/45 transition-all duration-300 hover:-translate-y-1 hover:border-ink/25 hover:shadow-xl hover:shadow-ink/5">
+    <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-ink/12 bg-white/45 transition-all duration-300 hover:-translate-y-1 hover:border-ink/25 hover:shadow-xl hover:shadow-ink/5">
       <div className="relative overflow-hidden bg-forest/5 p-3 sm:p-4">
         <img
           src={project.image}
           alt={project.imageAlt}
-          className="aspect-[16/10] w-full rounded-xl border border-ink/10 object-cover transition-transform duration-500 group-hover:scale-[1.025]"
+          className="aspect-16/10 w-full rounded-xl border border-ink/10 object-cover transition-transform duration-500 group-hover:scale-[1.025]"
           loading="lazy"
         />
 
@@ -174,7 +174,7 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           ))}
         </ul>
 
-        <div className="mt-auto mt-6 flex flex-wrap gap-2 border-t border-ink/10 pt-5">
+        <div className="mt-6 flex flex-wrap gap-2 border-t border-ink/10 pt-5">
           <a
             href={project.liveUrl}
             target="_blank"
