@@ -2,7 +2,7 @@ import { site } from "@/lib/site";
 
 export function PortfolioVisual() {
   return (
-    <div className="relative flex min-h-[250px] items-center justify-center overflow-hidden bg-[#e5e0d2] p-8 sm:min-h-[290px]">
+    <div className="relative flex min-h-62.5 items-center justify-center overflow-hidden bg-[#e5e0d2] p-8 sm:min-h-72.5">
       <div
         aria-hidden="true"
         className="absolute -right-8 -top-12 size-44 rounded-full bg-accent/65"
@@ -11,7 +11,7 @@ export function PortfolioVisual() {
         aria-hidden="true"
         className="absolute -bottom-20 -left-16 size-56 rounded-full border border-ink/10"
       />
-      <div className="relative w-full max-w-[410px] -rotate-[1.5deg] rounded-xl border border-ink/15 bg-paper p-2.5 shadow-[0_18px_45px_rgba(22,32,25,0.14)] transition-transform duration-500 group-hover:rotate-0 group-hover:scale-[1.02]">
+      <div className="relative w-full max-w-102.5 rotate-[-1.5deg] rounded-xl border border-ink/15 bg-paper p-2.5 shadow-[0_18px_45px_rgba(22,32,25,0.14)] transition-transform duration-500 group-hover:rotate-0 group-hover:scale-[1.02]">
         <div className="flex items-center gap-1.5 border-b border-ink/10 px-2 pb-2.5">
           <span className="size-1.5 rounded-full bg-ink/20" />
           <span className="size-1.5 rounded-full bg-ink/20" />
@@ -29,7 +29,7 @@ export function PortfolioVisual() {
               {site.initials}
             </span>
           </div>
-          <p className="mt-7 max-w-[310px] text-[clamp(1.4rem,3vw,2.15rem)] leading-[1.02] font-medium tracking-[-0.055em] text-ink">
+          <p className="mt-7 max-w-77.5 text-[clamp(1.4rem,3vw,2.15rem)] leading-[1.02] font-medium tracking-[-0.055em] text-ink">
             Simple products. Solid foundations.
           </p>
           <div className="mt-5 flex gap-1.5">
@@ -47,7 +47,7 @@ export function PortfolioVisual() {
           </div>
         </div>
       </div>
-      <span className="absolute bottom-5 left-5 rounded-full border border-ink/10 bg-paper/90 px-3 py-1.5 font-mono text-[9px] tracking-[0.1em] text-ink uppercase backdrop-blur-sm">
+      <span className="absolute bottom-5 left-5 rounded-full border border-ink/10 bg-paper/90 px-3 py-1.5 font-mono text-[9px] tracking-widest text-ink uppercase backdrop-blur-sm">
         Responsive by default
       </span>
     </div>

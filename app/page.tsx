@@ -7,7 +7,6 @@ import {
   SparkIcon,
 } from "@/components/icons";
 import { MobileNav } from "@/components/mobile-nav";
-import { PortfolioVisual } from "@/components/project-visual";
 import { navigation, stackGroups } from "@/lib/content";
 import { site } from "@/lib/site";
 
@@ -72,6 +71,135 @@ const additionalLearning = [
   },
 ];
 
+const projects = [
+  {
+    title: "Social Web App",
+    category: "Full-stack web application",
+    year: "2026",
+    description:
+      "A full-stack social media application where users can register, log in, create posts, like and comment on posts. Built with a REST API, JWT authentication, and authorization to protect user data and actions.",
+    image: "/social-web-app.png",
+    imageAlt: "Social Web App preview",
+    technologies: [
+      "React",
+      "Vite",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+    ],
+    liveUrl: "https://social-web-app-qdws.vercel.app/",
+    githubUrl: "https://github.com/kyawzin0-7-1/Social-Web-App",
+    live: true,
+  },
+  {
+    title: "Movie Review App",
+    category: "Web application",
+    year: "2026",
+    description:
+      "A movie discovery and review web application powered by the TMDB API, featuring dynamic genre filtering, real-time search, detailed movie pages, and actor profiles.",
+    image: "/movie-review.png",
+    imageAlt: "Movie Review App preview",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "TMDB API"],
+    liveUrl: "https://movie-review-sepia-three.vercel.app/",
+    githubUrl: "https://github.com/kyawzin0-7-1/Movie-Review",
+    live: true,
+  },
+  {
+    title: "TaskFlow – Todo App",
+    category: "Frontend application",
+    year: "2026",
+    description:
+      "A modern and responsive Todo application built with React and Material UI. Features task management, completion tracking, localStorage persistence, and dark/light mode support.",
+    image: "/todo-app.png",
+    imageAlt: "TaskFlow Todo App preview",
+    technologies: [
+      "React",
+      "Vite",
+      "Material UI",
+      "JavaScript",
+      "CSS",
+      "localStorage",
+    ],
+    liveUrl: "https://todo-app-two-iota-86.vercel.app/",
+    githubUrl: "https://github.com/kyawzin0-7-1/Todo-App",
+    live: true,
+  },
+];
+
+function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+  return (
+    <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-ink/12 bg-white/45 transition-all duration-300 hover:-translate-y-1 hover:border-ink/25 hover:shadow-xl hover:shadow-ink/5">
+      <div className="relative overflow-hidden bg-forest/5 p-3 sm:p-4">
+        <img
+          src={project.image}
+          alt={project.imageAlt}
+          className="aspect-[16/10] w-full rounded-xl border border-ink/10 object-cover transition-transform duration-500 group-hover:scale-[1.025]"
+          loading="lazy"
+        />
+
+        {project.live && (
+          <span className="absolute top-6 right-6 flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper/95 px-3 py-1.5 font-mono text-[9px] tracking-widest text-moss uppercase backdrop-blur-sm">
+            <span className="size-1.5 rounded-full bg-accent-strong" />
+            Live
+          </span>
+        )}
+      </div>
+
+      <div className="flex flex-1 flex-col p-5 sm:p-7">
+        <p className="font-mono text-[9px] tracking-[0.13em] text-moss uppercase">
+          {project.category} / {project.year}
+        </p>
+
+        <h3 className="mt-3 text-xl font-medium tracking-[-0.035em] sm:text-2xl">
+          {project.title}
+        </h3>
+
+        <p className="mt-3 text-[13px] leading-6 text-moss">
+          {project.description}
+        </p>
+
+        <ul
+          aria-label="Technologies used"
+          className="mt-5 flex flex-wrap gap-1.5"
+        >
+          {project.technologies.map((item) => (
+            <li
+              key={item}
+              className="rounded-full border border-ink/10 px-2.5 py-1 text-[9px] text-moss"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-auto mt-6 flex flex-wrap gap-2 border-t border-ink/10 pt-5">
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="group/btn inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-[11px] font-medium text-paper transition-colors hover:bg-forest"
+          >
+            Live Demo
+            <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
+          </a>
+
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="group/btn inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2.5 text-[11px] font-medium text-ink transition-colors hover:border-ink/35 hover:bg-accent"
+          >
+            <GithubIcon className="size-3.5" />
+            Source Code
+          </a>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function Home() {
   return (
     <>
@@ -89,6 +217,7 @@ export default function Home() {
             <span className="grid size-9 place-items-center rounded-full bg-accent font-mono text-[11px] font-semibold tracking-[-0.02em] text-ink transition-transform duration-300 group-hover:rotate-6">
               {site.initials}
             </span>
+
             <span className="flex flex-col leading-none">
               <span className="text-[13px] font-medium tracking-[-0.01em]">
                 {site.shortName}
@@ -141,10 +270,12 @@ export default function Home() {
             aria-hidden="true"
             className="hero-grid absolute inset-0 opacity-80"
           />
+
           <div
             aria-hidden="true"
             className="absolute -top-72 -right-48 size-144 rounded-full bg-accent/[0.07] blur-3xl"
           />
+
           <div className="relative mx-auto max-w-295 px-5 pt-16 pb-14 sm:px-8 sm:pt-20 sm:pb-16 lg:px-10 lg:pt-24 lg:pb-20">
             <div className="grid items-center gap-16 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10">
               <div className="animate-rise">
@@ -177,6 +308,7 @@ export default function Home() {
                     Explore my work
                     <ArrowRightIcon className="size-4 transition-transform duration-200 group-hover:translate-x-1" />
                   </a>
+
                   <a
                     href={`mailto:${site.email}`}
                     className="inline-flex items-center gap-2.5 rounded-full bg-paper px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-accent"
@@ -198,6 +330,7 @@ export default function Home() {
               <div className="animate-rise-late relative mx-auto aspect-square w-full max-w-118.75 lg:mr-0">
                 <div aria-hidden="true" className="orbit-ring orbit-ring-one" />
                 <div aria-hidden="true" className="orbit-ring orbit-ring-two" />
+
                 <div
                   aria-hidden="true"
                   className="absolute inset-[27%] rounded-full border border-paper/10 bg-paper/[0.035] shadow-[inset_0_0_60px_rgba(215,240,108,0.035)]"
@@ -250,219 +383,25 @@ export default function Home() {
                   Built with purpose.
                 </h2>
               </div>
+
               <p className="max-w-87.5 text-sm leading-6 text-moss">
-                A look at what I&apos;ve built and how I think about digital
-                products.
+                A selection of projects built through learning, experimentation,
+                and hands-on development.
               </p>
             </div>
 
-            <div className="mt-12 space-y-6">
-              {/* Social Web App Project */}
-              <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
-                <div className="order-2 flex items-center justify-center overflow-hidden bg-forest/5 p-4 sm:p-6 lg:order-1">
-                  <img
-                    src="/social-web-app.png"
-                    alt="Social Web App preview"
-                    className="w-full rounded-2xl border border-ink/10 object-cover shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
-                    loading="lazy"
-                  />
-                </div>
-
-                <div className="order-1 flex flex-col p-6 sm:p-8 lg:order-2 lg:justify-center lg:p-10">
-                  <div className="flex items-center justify-between gap-4">
-                    <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
-                      Full-stack web application / 2026
-                    </p>
-                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
-                      <span className="size-1.5 rounded-full bg-accent-strong" />
-                      Live
-                    </span>
-                  </div>
-
-                  <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
-                    Social Web App
-                  </h3>
-
-                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
-                    A full-stack social media application where users can
-                    register, log in, create posts, like and comment on posts.
-                    Built with a REST API, JWT authentication, and authorization
-                    to protect user data and actions.
-                  </p>
-
-                  <ul
-                    aria-label="Technologies used"
-                    className="mt-6 flex flex-wrap gap-1.5"
-                  >
-                    {[
-                      "React",
-                      "Vite",
-                      "TypeScript",
-                      "Node.js",
-                      "Express",
-                      "Prisma",
-                      "PostgreSQL",
-                    ].map((item) => (
-                      <li
-                        key={item}
-                        className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-ink/10 pt-6">
-                    <a
-                      href="https://social-web-app-qdws.vercel.app/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group/btn inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-xs font-medium text-paper transition-colors hover:bg-forest"
-                    >
-                      Live Demo
-                      <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
-                    </a>
-
-                    <a
-                      href="https://github.com/kyawzin0-7-1/Social-Web-App"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group/btn inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-5 py-2.5 text-xs font-medium text-ink transition-colors hover:border-ink/35 hover:bg-accent"
-                    >
-                      <GithubIcon className="size-3.5" />
-                      Code
-                    </a>
-                  </div>
-                </div>
-              </article>
-
-              {/* Movie Review Project */}
-              <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
-                <div className="order-2 flex items-center justify-center overflow-hidden bg-forest/5 p-4 sm:p-6 lg:order-1">
-                  <img
-                    src="/movie-review.png"
-                    alt="Movie Review Web Application preview"
-                    className="w-full rounded-2xl border border-ink/10 object-cover shadow-sm transition-transform duration-300 group-hover:scale-[1.02]"
-                  />
-                </div>
-
-                <div className="order-1 flex flex-col p-6 sm:p-8 lg:order-2 lg:justify-center lg:p-10">
-                  <div className="flex items-center justify-between gap-4">
-                    <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
-                      Web application / 2026
-                    </p>
-                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
-                      <span className="size-1.5 rounded-full bg-accent-strong" />
-                      Live
-                    </span>
-                  </div>
-
-                  <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
-                    Movie Review App
-                  </h3>
-
-                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
-                    A movie discovery and review web application powered by the
-                    TMDB API, featuring dynamic genre filtering, real-time
-                    search, detailed movie pages, and actor profiles.
-                  </p>
-
-                  <ul
-                    aria-label="Technologies used"
-                    className="mt-6 flex flex-wrap gap-1.5"
-                  >
-                    {["Next.js", "TypeScript", "Tailwind CSS", "TMDB API"].map(
-                      (item) => (
-                        <li
-                          key={item}
-                          className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
-                        >
-                          {item}
-                        </li>
-                      ),
-                    )}
-                  </ul>
-
-                  <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-ink/10 pt-6">
-                    <a
-                      href="https://movie-review-sepia-three.vercel.app/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group/btn inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-xs font-medium text-paper transition-colors hover:bg-forest"
-                    >
-                      Live Demo
-                      <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
-                    </a>
-
-                    <a
-                      href="https://github.com/kyawzin0-7-1/Movie-Review"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group/btn inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-5 py-2.5 text-xs font-medium text-ink transition-colors hover:border-ink/35 hover:bg-accent"
-                    >
-                      <GithubIcon className="size-3.5" />
-                      Code
-                    </a>
-                  </div>
-                </div>
-              </article>
-
-              {/* Portfolio Project */}
-              <article className="group grid overflow-hidden rounded-[26px] border border-ink/12 bg-white/45 lg:grid-cols-[1.08fr_0.92fr]">
-                <div className="order-2 lg:order-1">
-                  <PortfolioVisual />
-                </div>
-                <div className="order-1 flex flex-col p-6 sm:p-8 lg:order-2 lg:justify-center lg:p-10">
-                  <div className="flex items-center justify-between gap-4">
-                    <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
-                      Personal website / 2026
-                    </p>
-                    <span className="flex items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 py-1 font-mono text-[8px] tracking-widest text-moss uppercase">
-                      <span className="size-1.5 rounded-full bg-accent-strong" />
-                      Live
-                    </span>
-                  </div>
-                  <h3 className="mt-4 text-2xl font-medium tracking-[-0.035em]">
-                    A portfolio built to grow.
-                  </h3>
-                  <p className="mt-3 max-w-130 text-sm leading-6 text-moss">
-                    A responsive home for my work, designed around clear
-                    hierarchy, fast pages, and content that is easy to update as
-                    new projects ship.
-                  </p>
-                  <div className="mt-8 flex flex-wrap items-center justify-between gap-5 border-t border-ink/10 pt-6">
-                    <ul
-                      aria-label="Technologies used"
-                      className="flex flex-wrap gap-1.5"
-                    >
-                      {["Next.js", "TypeScript", "Tailwind CSS"].map((item) => (
-                        <li
-                          key={item}
-                          className="rounded-full border border-ink/10 px-2.5 py-1 text-[10px] text-moss"
-                        >
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                    <a
-                      href={site.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group/link inline-flex items-center gap-2 text-xs font-medium transition-colors hover:text-moss"
-                    >
-                      More on GitHub
-                      <ArrowUpRightIcon className="size-3.5 transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" />
-                    </a>
-                  </div>
-                </div>
-              </article>
+            <div className="mt-12 grid gap-6 md:grid-cols-2">
+              {projects.map((project) => (
+                <ProjectCard key={project.title} project={project} />
+              ))}
             </div>
 
-            <div className="mt-5 flex flex-col justify-between gap-4 rounded-2xl border border-dashed border-ink/15 px-5 py-4 sm:flex-row sm:items-center">
+            <div className="mt-8 flex flex-col justify-between gap-4 rounded-2xl border border-dashed border-ink/15 px-5 py-4 sm:flex-row sm:items-center">
               <p className="text-xs leading-5 text-moss">
-                More case studies are on the way. GitHub is the best place to
-                follow along in the meantime.
+                More projects and case studies are on the way. Follow my GitHub
+                to see what I build next.
               </p>
+
               <a
                 href={site.github}
                 target="_blank"
@@ -485,6 +424,7 @@ export default function Home() {
             <div className="grid gap-12 lg:grid-cols-[0.78fr_1.22fr] lg:gap-20">
               <div>
                 <Eyebrow>02 / About</Eyebrow>
+
                 <h2 className="mt-4 max-w-97.5 text-[clamp(2.3rem,4.6vw,3.8rem)] leading-[0.98] font-medium tracking-[-0.055em]">
                   Good software should feel easy.
                 </h2>
@@ -493,6 +433,7 @@ export default function Home() {
                   <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-ink text-lg font-medium tracking-[-0.04em] text-paper">
                     {site.initials}
                   </span>
+
                   <div className="min-w-0">
                     <p className="text-sm font-medium">{site.name}</p>
                     <p className="mt-1 text-xs text-moss">{site.role}</p>
@@ -513,6 +454,7 @@ export default function Home() {
                   problem, shaping the interface, and making the pieces work
                   together.
                 </p>
+
                 <p>
                   Most of my work lives in the JavaScript ecosystem. React and
                   Next.js help me build interfaces that stay understandable as
@@ -533,6 +475,7 @@ export default function Home() {
                     Tools I use to ship.
                   </h3>
                 </div>
+
                 <p className="max-w-82.5 text-xs leading-5 text-moss">
                   A practical stack for building across the web, APIs, and
                   mobile.
@@ -552,8 +495,10 @@ export default function Home() {
                           {group.description}
                         </p>
                       </div>
+
                       <span className="mt-1 size-2 shrink-0 rounded-full bg-accent-strong" />
                     </div>
+
                     <ul className="mt-5 flex flex-wrap gap-1.5">
                       {group.items.map((item) => (
                         <li
@@ -584,6 +529,7 @@ export default function Home() {
                   Learning with purpose.
                 </h2>
               </div>
+
               <p className="max-w-87.5 text-sm leading-6 text-moss">
                 Courses and certifications that helped build my foundation in
                 web development.
@@ -612,9 +558,11 @@ export default function Home() {
                   <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
                     Fairway Web / Basic Course
                   </p>
+
                   <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em]">
                     Basic Course
                   </h3>
+
                   <p className="mt-3 text-sm leading-6 text-moss">
                     A foundation in programming, web development, databases, and
                     building web applications.
@@ -673,9 +621,11 @@ export default function Home() {
                   <p className="font-mono text-[10px] tracking-[0.13em] text-moss uppercase">
                     Fairway Web / Professional Course
                   </p>
+
                   <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em]">
                     Professional Course
                   </h3>
+
                   <p className="mt-3 text-sm leading-6 text-moss">
                     Advanced web development topics covering frontend
                     technologies, React, backend programming, databases, and
@@ -729,6 +679,7 @@ export default function Home() {
                     Additional learning.
                   </h3>
                 </div>
+
                 <p className="max-w-87.5 text-xs leading-5 text-moss">
                   Other technologies and frameworks I have studied and practiced
                   through hands-on learning and projects.
@@ -748,6 +699,7 @@ export default function Home() {
                           {group.description}
                         </p>
                       </div>
+
                       <span className="mt-1 size-2 shrink-0 rounded-full bg-accent-strong" />
                     </div>
 
@@ -777,6 +729,7 @@ export default function Home() {
             aria-hidden="true"
             className="absolute -top-28 -right-32 size-80 rounded-full border border-ink/10"
           />
+
           <div
             aria-hidden="true"
             className="absolute -top-20 -right-16 size-56 rounded-full bg-accent/55"
@@ -786,9 +739,11 @@ export default function Home() {
             <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-20">
               <div>
                 <Eyebrow>04 / Contact</Eyebrow>
+
                 <h2 className="mt-4 max-w-180 text-[clamp(2.7rem,6vw,5.4rem)] leading-[0.93] font-medium tracking-[-0.062em]">
                   Let&apos;s make something useful.
                 </h2>
+
                 <p className="mt-7 max-w-130 text-sm leading-7 text-moss sm:text-base sm:leading-8">
                   I&apos;m open to conversations about web products and
                   full-stack work. If you have something in mind, I&apos;d be
@@ -800,6 +755,7 @@ export default function Home() {
                 <p className="font-mono text-[9px] tracking-[0.14em] text-moss uppercase">
                   The quickest way to reach me
                 </p>
+
                 <a
                   href={`mailto:${site.email}`}
                   className="mt-5 flex items-center gap-3 rounded-xl p-1 -m-1 transition-colors hover:bg-paper/65"
@@ -807,6 +763,7 @@ export default function Home() {
                   <span className="grid size-11 place-items-center rounded-full bg-ink text-paper">
                     <EmailIcon className="size-5" />
                   </span>
+
                   <div className="min-w-0">
                     <p className="text-sm font-medium">Email</p>
                     <p className="mt-0.5 truncate font-mono text-[10px] text-moss">
@@ -814,6 +771,7 @@ export default function Home() {
                     </p>
                   </div>
                 </a>
+
                 <a
                   href={`mailto:${site.email}`}
                   className="group mt-6 flex items-center justify-between rounded-xl bg-ink px-4 py-3.5 text-sm font-medium text-paper transition-colors hover:bg-forest"
@@ -821,11 +779,13 @@ export default function Home() {
                   Send me an email
                   <ArrowUpRightIcon className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </a>
+
                 <div className="mt-5 flex items-center justify-between gap-4 border-t border-ink/10 pt-4">
                   <span className="flex items-center gap-2 text-[10px] leading-5 text-moss">
                     <span className="size-1.5 rounded-full bg-accent-strong" />
                     Open to new collaborations
                   </span>
+
                   <a
                     href={site.github}
                     target="_blank"
@@ -849,8 +809,10 @@ export default function Home() {
             <span className="grid size-7 place-items-center rounded-full bg-ink font-mono text-[8px] font-medium text-paper">
               {site.initials}
             </span>
+
             <span>© 2026 {site.name}. Built with care.</span>
           </div>
+
           <div className="flex items-center gap-5">
             <a
               href={`mailto:${site.email}`}
@@ -859,9 +821,11 @@ export default function Home() {
               <EmailIcon className="size-3.5" />
               Email
             </a>
+
             <a href="#top" className="transition-colors hover:text-ink">
               Back to top ↑
             </a>
+
             <a
               href={site.github}
               target="_blank"
