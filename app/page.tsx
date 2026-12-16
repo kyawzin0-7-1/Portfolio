@@ -592,7 +592,7 @@ export default function Home() {
               {/* Basic Course Certificate */}
               <article className="group overflow-hidden rounded-[26px] border border-ink/12 bg-white/45">
                 <a
-                  href="https://fairwayweb.com/profile/certificate/2833"
+                  href="https://fairwayweb.com/certificates/verify?code=PBE-3-5025"
                   target="_blank"
                   rel="noreferrer"
                   className="block overflow-hidden bg-paper-deep/50 p-4 sm:p-6"
@@ -641,7 +641,7 @@ export default function Home() {
                   </ul>
 
                   <a
-                    href="https://fairwayweb.com/profile/certificate/2833"
+                    href="https://fairwayweb.com/certificates/verify?code=PBE-3-5025"
                     target="_blank"
                     rel="noreferrer"
                     className="group/link mt-7 inline-flex items-center gap-2 border-t border-ink/10 pt-5 text-xs font-medium transition-colors hover:text-moss"
@@ -655,7 +655,7 @@ export default function Home() {
               {/* Professional Course Certificate */}
               <article className="group overflow-hidden rounded-[26px] border border-ink/12 bg-white/45">
                 <a
-                  href="https://fairwayweb.com/profile/certificate/2831"
+                  href="https://fairwayweb.com/certificates/verify?code=PWD-4-5025"
                   target="_blank"
                   rel="noreferrer"
                   className="block overflow-hidden bg-paper-deep/50 p-4 sm:p-6"
@@ -710,7 +710,7 @@ export default function Home() {
                   </ul>
 
                   <a
-                    href="https://fairwayweb.com/profile/certificate/2831"
+                    href="https://fairwayweb.com/certificates/verify?code=PWD-4-5025"
                     target="_blank"
                     rel="noreferrer"
                     className="group/link mt-7 inline-flex items-center gap-2 border-t border-ink/10 pt-5 text-xs font-medium transition-colors hover:text-moss"
