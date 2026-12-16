@@ -36,20 +36,34 @@ const additionalLearning = [
   },
   {
     label: "React Ecosystem",
-    description: "Building component-based applications with React.",
-    items: ["React", "React Router", "React Query", "React Hook Form", "MUI"],
+    description:
+      "Building component-based applications, routing, state, and async data flows with React.",
+    items: [
+      "React",
+      "React Router",
+      "React Router Loaders",
+      "Protected Routes",
+      "Context API",
+      "Suspense & Loading Skeletons",
+      "React Query",
+      "React Hook Form",
+      "MUI",
+    ],
   },
   {
-    label: "Backend Development",
-    description: "Working with APIs, databases, and authentication.",
+    label: "Backend & Real-Time",
+    description:
+      "Working with APIs, databases, authentication, and real-time events.",
     items: [
       "Node.js",
       "Express",
       "Prisma ORM",
       "SQLite",
       "PostgreSQL",
+      "MongoDB",
       "REST API",
-      "JWT Authentication",
+      "JWT & Cookie Auth",
+      "Socket.io",
     ],
   },
   {
@@ -458,11 +472,11 @@ export default function Home() {
                 <p>
                   Most of my work lives in the JavaScript ecosystem. React and
                   Next.js help me build interfaces that stay understandable as
-                  they grow. Node, Express, Prisma, and PostgreSQL give those
-                  interfaces a solid foundation, with JWT authentication and
-                  authorization handling access to protected data. React Native
-                  and Expo are there when the experience needs to leave the
-                  browser.
+                  they grow. Node, Express, Prisma, PostgreSQL, and MongoDB give
+                  those interfaces a solid foundation, with JWT cookie
+                  authentication, authorization, and Socket.io supporting
+                  protected data and real-time interactions. React Native and
+                  Expo are there when the experience needs to leave the browser.
                 </p>
               </div>
             </div>
