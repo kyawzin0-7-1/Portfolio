@@ -22,7 +22,7 @@ const stackGroups = [
   {
     label: "Frontend & UI",
     description:
-      "Interactive interfaces, routing, client state, and loading states.",
+      "Building responsive interfaces, routing, client state, and data-driven experiences.",
     items: [
       "React",
       "Next.js",
@@ -37,27 +37,29 @@ const stackGroups = [
   {
     label: "Backend, Data & Auth",
     description:
-      "APIs, relational and document databases, authentication, and live events.",
+      "Developing APIs, working with databases, authentication, authorization, and real-time features.",
     items: [
       "Node.js",
       "Express",
       "Prisma ORM",
       "PostgreSQL",
       "MongoDB",
-      "JWT & Cookie Auth",
+      "JWT Auth",
+      "HTTP-only Cookies",
+      "LocalStorage",
       "Socket.io",
     ],
   },
   {
     label: "Mobile Development",
     description:
-      "Building cross-platform mobile applications and navigation flows.",
+      "Exploring cross-platform mobile development and navigation flows.",
     items: ["React Native", "Expo", "Expo Router"],
   },
   {
     label: "Development & Deployment",
     description:
-      "API testing, source control, and deploying applications to the cloud.",
+      "Testing APIs, managing source code, and deploying applications.",
     items: ["Postman", "Git", "GitHub", "Vercel", "Render"],
   },
 ];
@@ -97,7 +99,7 @@ const additionalLearning = [
   {
     label: "Backend & Real-Time",
     description:
-      "Working with APIs, databases, authentication, and real-time events.",
+      "Working with APIs, databases, authentication, authorization, and real-time events.",
     items: [
       "Node.js",
       "Express",
@@ -106,7 +108,9 @@ const additionalLearning = [
       "PostgreSQL",
       "MongoDB",
       "REST API",
-      "JWT & Cookie Auth",
+      "JWT Authentication",
+      "Cookie-based Auth",
+      "LocalStorage Token Auth",
       "Socket.io",
     ],
   },
@@ -135,13 +139,14 @@ const projects = [
     category: "Full-stack real estate platform",
     year: "2026",
     description:
-      "A full-stack real estate platform where users can explore, search, and manage property listings. Features include user authentication, property management, saved listings, interactive maps, image uploads, real-time chat, and notifications.",
+      "A real estate platform where users can explore, search, and manage property listings. Features include authentication, saved properties, interactive maps, image uploads, real-time chat, and notifications.",
     image: "/myanestate.png",
     imageAlt: "MyanEstate real estate platform preview",
     technologies: [
       "React",
       "Vite",
       "SCSS",
+      "React Router",
       "Node.js",
       "Express",
       "Prisma",
@@ -160,7 +165,7 @@ const projects = [
     category: "Full-stack web application",
     year: "2026",
     description:
-      "A full-stack social media application where users can register, log in, create posts, like and comment on posts. Built with a REST API, JWT authentication, and authorization to protect user data and actions.",
+      "A social media application where users can register, log in, create posts, like and comment on posts. Built with a REST API, JWT authentication, and authorization to protect user data and actions.",
     image: "/social-web-app.png",
     imageAlt: "Social Web App preview",
     technologies: [
@@ -181,7 +186,7 @@ const projects = [
     category: "Web application",
     year: "2026",
     description:
-      "A movie discovery and review web application powered by the TMDB API, featuring dynamic genre filtering, real-time search, detailed movie pages, and actor profiles.",
+      "A movie discovery and review web application powered by the TMDB API, featuring dynamic genre filtering, search, detailed movie pages, and actor profiles.",
     image: "/movie-review.png",
     imageAlt: "Movie Review App preview",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "TMDB API"],
@@ -194,7 +199,7 @@ const projects = [
     category: "Frontend application",
     year: "2026",
     description:
-      "A modern and responsive Todo application built with React and Material UI. Features task management, completion tracking, localStorage persistence, and dark/light mode support.",
+      "A responsive Todo application built with React and Material UI. Features task management, completion tracking, localStorage persistence, and dark/light mode support.",
     image: "/todo-app.png",
     imageAlt: "TaskFlow Todo App preview",
     technologies: [
@@ -365,7 +370,7 @@ export default function Home() {
                 <div className="flex items-center gap-3">
                   <span className="status-dot size-1.5 rounded-full bg-accent" />
                   <p className="font-mono text-[10px] tracking-[0.17em] text-paper/60 uppercase">
-                    Full-stack developer · JavaScript & React
+                    Junior Full-Stack Developer · Backend-focused
                   </p>
                 </div>
 
@@ -378,9 +383,10 @@ export default function Home() {
                 </h1>
 
                 <p className="mt-8 max-w-125 text-[15px] leading-7 text-paper/62 sm:text-base sm:leading-8">
-                  From the interface to the database, I turn ideas into clear,
-                  dependable digital experiences. I work across React, Next.js,
-                  and Node to build products that are useful and easy to use.
+                  I build full-stack web applications with a stronger interest
+                  in backend development — from designing APIs and working with
+                  databases to connecting reliable backend systems with
+                  thoughtful user interfaces.
                 </p>
 
                 <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -406,7 +412,7 @@ export default function Home() {
                     Currently
                   </span>
                   <span className="h-px w-6 bg-paper/20" />
-                  <span>Building across the interface, APIs, and data</span>
+                  <span>Learning, building, and exploring backend systems</span>
                 </div>
               </div>
 
@@ -530,19 +536,27 @@ export default function Home() {
 
               <div className="space-y-6 text-[15px] leading-7 text-moss sm:text-base sm:leading-8">
                 <p className="text-[clamp(1.25rem,2.1vw,1.65rem)] leading-[1.45] tracking-tight text-ink">
-                  I enjoy the whole path of a product: understanding the
-                  problem, shaping the interface, and making the pieces work
-                  together.
+                  I enjoy the whole journey of building a product: understanding
+                  the problem, shaping the interface, and making all the pieces
+                  work together.
                 </p>
 
                 <p>
-                  Most of my work lives in the JavaScript ecosystem. React and
-                  Next.js help me build interfaces that stay understandable as
-                  they grow. Node, Express, Prisma, PostgreSQL, and MongoDB give
-                  those interfaces a solid foundation, with JWT cookie
-                  authentication, authorization, and Socket.io supporting
-                  protected data and real-time interactions. React Native and
-                  Expo are there when the experience needs to leave the browser.
+                  I&apos;m a Junior Full-Stack Developer with a stronger
+                  interest in backend development. I enjoy working behind the
+                  scenes: designing REST APIs, structuring databases, handling
+                  authentication and authorization, and building the logic that
+                  powers web applications.
+                </p>
+
+                <p>
+                  Most of my work lives in the JavaScript ecosystem. I use React
+                  and Next.js to build user interfaces, while Node.js, Express,
+                  Prisma, PostgreSQL, and MongoDB help me develop backend
+                  systems. I have experience with JWT-based authentication using
+                  HTTP-only cookies and LocalStorage, as well as Socket.io for
+                  real-time interactions. I also explore React Native and Expo
+                  to build experiences beyond the browser.
                 </p>
               </div>
             </div>
@@ -552,13 +566,13 @@ export default function Home() {
                 <div>
                   <Eyebrow>The toolkit</Eyebrow>
                   <h3 className="mt-3 text-2xl font-medium tracking-[-0.035em]">
-                    Tools I use to ship.
+                    Tools I use to build.
                   </h3>
                 </div>
 
                 <p className="max-w-82.5 text-xs leading-5 text-moss">
-                  A practical stack for building across the web, APIs, mobile,
-                  and deployment.
+                  Technologies and tools I use across frontend development,
+                  backend systems, API testing, and deployment.
                 </p>
               </div>
 
@@ -825,9 +839,9 @@ export default function Home() {
                 </h2>
 
                 <p className="mt-7 max-w-130 text-sm leading-7 text-moss sm:text-base sm:leading-8">
-                  I&apos;m open to conversations about web products and
-                  full-stack work. If you have something in mind, I&apos;d be
-                  glad to hear it.
+                  I&apos;m open to opportunities to learn, collaborate, and
+                  contribute to web development projects, especially those
+                  involving backend development and full-stack applications.
                 </p>
               </div>
 
@@ -863,7 +877,7 @@ export default function Home() {
                 <div className="mt-5 flex items-center justify-between gap-4 border-t border-ink/10 pt-4">
                   <span className="flex items-center gap-2 text-[10px] leading-5 text-moss">
                     <span className="size-1.5 rounded-full bg-accent-strong" />
-                    Open to new collaborations
+                    Open to new opportunities
                   </span>
 
                   <a
