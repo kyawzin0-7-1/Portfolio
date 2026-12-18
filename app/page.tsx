@@ -37,7 +37,7 @@ const stackGroups = [
   {
     label: "Backend, Data & Auth",
     description:
-      "APIs, relational and document databases, sessions, and live events.",
+      "APIs, relational and document databases, authentication, and live events.",
     items: [
       "Node.js",
       "Express",
@@ -49,10 +49,16 @@ const stackGroups = [
     ],
   },
   {
-    label: "Mobile & Shipping",
+    label: "Mobile Development",
     description:
-      "Cross-platform mobile apps, version control, and cloud deployment.",
-    items: ["React Native", "Expo", "Git & GitHub", "Vercel"],
+      "Building cross-platform mobile applications and navigation flows.",
+    items: ["React Native", "Expo", "Expo Router"],
+  },
+  {
+    label: "Development & Deployment",
+    description:
+      "API testing, source control, and deploying applications to the cloud.",
+    items: ["Postman", "Git", "GitHub", "Vercel", "Render"],
   },
 ];
 
@@ -124,6 +130,31 @@ const additionalLearning = [
 ];
 
 const projects = [
+  {
+    title: "MyanEstate",
+    category: "Full-stack real estate platform",
+    year: "2026",
+    description:
+      "A full-stack real estate platform where users can explore, search, and manage property listings. Features include user authentication, property management, saved listings, interactive maps, image uploads, real-time chat, and notifications.",
+    image: "/myanestate.png",
+    imageAlt: "MyanEstate real estate platform preview",
+    technologies: [
+      "React",
+      "Vite",
+      "SCSS",
+      "Node.js",
+      "Express",
+      "Prisma",
+      "MongoDB",
+      "JWT",
+      "Cloudinary",
+      "Leaflet",
+      "Socket.io",
+    ],
+    liveUrl: "https://realestate-client-orcin.vercel.app/",
+    githubUrl: "https://github.com/kyawzin0-7-1/Realestate",
+    live: true,
+  },
   {
     title: "Social Web App",
     category: "Full-stack web application",
@@ -388,15 +419,12 @@ export default function Home() {
                   className="absolute inset-[27%] rounded-full border border-paper/10 bg-paper/[0.035] shadow-[inset_0_0_60px_rgba(215,240,108,0.035)]"
                 />
 
-                <div className="absolute top-1/2 left-1/2 flex size-[27%] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-paper/15 bg-forest/80 backdrop-blur-sm">
-                  <div className="text-center">
-                    <p className="text-[clamp(2.2rem,5vw,3.8rem)] leading-none font-medium tracking-[-0.075em]">
-                      {site.initials}
-                    </p>
-                    <p className="mt-2 font-mono text-[8px] tracking-[0.2em] text-paper/55 uppercase">
-                      Developer
-                    </p>
-                  </div>
+                <div className="absolute top-1/2 left-1/2 flex size-[46%] -translate-x-1/2 -translate-y-1/2 items-center justify-center overflow-hidden rounded-full border-2 border-accent/60 bg-forest shadow-[0_0_30px_rgba(215,240,108,0.2)]">
+                  <img
+                    src="/profile.jpg"
+                    alt="KZ Profile"
+                    className="h-full w-full rounded-full object-cover"
+                  />
                 </div>
 
                 <div className="animate-float absolute top-[9%] left-[2%] flex items-center gap-2.5 rounded-full border border-paper/12 bg-forest/90 py-2 pr-4 pl-2.5 shadow-lg backdrop-blur-sm sm:left-[5%]">
@@ -529,12 +557,12 @@ export default function Home() {
                 </div>
 
                 <p className="max-w-82.5 text-xs leading-5 text-moss">
-                  A practical stack for building across the web, APIs, and
-                  mobile.
+                  A practical stack for building across the web, APIs, mobile,
+                  and deployment.
                 </p>
               </div>
 
-              <div className="mt-8 grid gap-4 md:grid-cols-3">
+              <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 {stackGroups.map((group) => (
                   <div
                     key={group.label}
